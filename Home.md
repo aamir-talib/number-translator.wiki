@@ -1,7 +1,7 @@
 #Number Translator
 
 ## Road Map
-* Add support for numbers larger than decillion
+* Add support for numbers larger than 999 novemcentillion
 * Add translation for other common languages
 
 ## References
